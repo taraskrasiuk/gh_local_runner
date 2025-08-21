@@ -1,0 +1,9 @@
+version: "3"
+services:
+  runner:
+    build:
+      context: ./docker/runner
+    environment:
+      - ACCESS_TOKEN=
+      - OWNER=
+      - REPOSITORY=
